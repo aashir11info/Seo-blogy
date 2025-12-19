@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Blogy - Professional Tech Blog, Design & Digital Marketing Insights 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Enhanced SEO Meta Tags -->
+  <meta name="description" content="Blogy offers expert articles on web development, AI technology, graphic design trends, SEO strategies, digital marketing tips, and freelancing guides. Learn from industry professionals and grow your skills with our comprehensive tutorials and resources.">
+  <meta name="keywords" content="tech blog 2025, web development tutorials, AI artificial intelligence, graphic design trends, SEO optimization guide, digital marketing strategies, freelancing tips, personal branding, content marketing, bootstrap templates, responsive web design, keyword research, backlink building, social media marketing, WordPress SEO, JavaScript tutorials, CSS frameworks, UI UX design, online business, passive income">
+  <meta name="author" content="Blogy Editorial Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://www.blogy.com">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Blogy - Professional Tech Blog, Design & Digital Marketing Insights">
+  <meta property="og:description" content="Master technology, design, and digital marketing with expert tutorials, SEO tips, and industry insights from professional creators.">
+  <meta property="og:image" content="https://www.blogy.com/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://www.blogy.com">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blogy">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@blogyofficial">
+  <meta name="twitter:title" content="Blogy - Tech, Design & Marketing Blog">
+  <meta name="twitter:description" content="Expert articles on web development, SEO, design, and digital marketing.">
+  <meta name="twitter:image" content="https://www.blogy.com/assets/img/og-image.jpg">
+
+  <!-- Structured Data - Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Blogy",
+    "url": "https://www.blogy.com",
+    "logo": "https://www.blogy.com/assets/img/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/blogy",
+      "https://www.twitter.com/blogyofficial",
+      "https://www.linkedin.com/company/blogy",
+      "https://www.instagram.com/blogy"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data - Website Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Blogy",
+    "url": "https://www.blogy.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.blogy.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <style>
+    :root {
+      --primary-color: #4A90E2;
+      --secondary-color: #2ECC71;
+      --dark-color: #2C3E50;
+      --light-bg: #F8F9FA;
+      --text-color: #333;
+      --border-radius: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-color);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    /* Header Styles */
+    .header {
+      background: white;
+      padding: 20px 0;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin: 0;
+    }
+
+    .logo span {
+      color: var(--secondary-color);
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 15px;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--primary-color);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+      opacity: 0.3;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+
+    /* Section Styles */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: var(--dark-color);
+      margin-bottom: 15px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: var(--primary-color);
+      border-radius: 2px;
+    }
+
+    .section-title p {
+      font-size: 18px;
+      color: #666;
+      max-width: 700px;
+      margin: 20px auto 0;
+    }
+
+    /* Card Styles */
+    .card {
+      border: none;
+      border-radius: var(--border-radius);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .card-img-top {
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 25px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: var(--dark-color);
+    }
+
+    .card-text {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* Button Styles */
+    .btn-primary {
+      background: var(--primary-color);
+      border: none;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #3a7bc8;
+      transform: scale(1.05);
+    }
+
+    .btn-outline-primary {
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .btn-outline-primary:hover {
+      background: var(--primary-color);
+      color: white;
+    }
+
+    /* Stats Section */
+    .stats-item {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .stats-item i {
+      font-size: 50px;
+      color: var(--primary-color);
+      margin-bottom: 15px;
+    }
+
+    .stats-item h3 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--dark-color);
+      margin-bottom: 10px;
+    }
+
+    .stats-item p {
+      color: #666;
+      font-size: 16px;
+    }
+
+    /* Newsletter Section */
+    .newsletter {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 60px 0;
+      border-radius: var(--border-radius);
+    }
+
+    .newsletter h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .newsletter-form input {
+      border-radius: 25px 0 0 25px;
+      border: none;
+      padding: 15px 25px;
+      font-size: 16px;
+    }
+
+    .newsletter-form button {
+      border-radius: 0 25px 25px 0;
+      padding: 15px 35px;
+      background: var(--secondary-color);
+      border: none;
+      font-weight: 600;
+    }
+
+    /* Footer Styles */
+    .footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+
+    .footer h4 {
+      color: white;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer a:hover {
+      color: var(--primary-color);
+    }
+
+    .social-links a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 10px;
+      transition: all 0.3s;
+    }
+
+    .social-links a:hover {
+      background: var(--primary-color);
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+      .section { padding: 50px 0; }
+      .section-title h2 { font-size: 28px; }
+    }
+
+    .bg-light {
+      background: var(--light-bg) !important;
+    }
+
+    .text-muted {
+      color: #666 !important;
+    }
+
+    .badge {
+      padding: 6px 12px;
+      border-radius: 15px;
+      font-weight: 500;
+      font-size: 12px;
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container d-flex justify-content-between align-items-center">
+    <a href="index.html" class="logo text-decoration-none"><h1>Blogy<span>.</span></h1></a>
+
+    <nav class="d-none d-md-block">
+      <ul class="d-flex gap-4 mb-0">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#blog">Articles</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    
+    <form class="d-flex ms-3" role="search" aria-label="Search articles">
+      <input class="form-control me-2" type="search" placeholder="Search SEO, Design, Tech..." aria-label="Search blog articles">
+      <button class="btn btn-outline-primary" type="submit">Search</button>
+    </form>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero text-center">
+  <div class="container" data-aos="fade-up">
+    <h2>Learn. Design. Grow Your Digital Presence.</h2>
+    <p>Discover expert insights on web development, SEO optimization, graphic design, digital marketing strategies, and freelancing success. Join 50,000+ professionals mastering digital skills with our comprehensive guides and tutorials.</p>
+    <div class="mt-4">
+      <a href="#featured" class="btn btn-primary me-3">Explore Featured Posts</a>
+      <a href="#newsletter" class="btn btn-outline-light">Subscribe to Newsletter</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS SECTION ================= -->
+<section class="section bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-6">
+        <div class="stats-item" data-aos="fade-up">
+          <i class="bi bi-file-earmark-text"></i>
+          <h3>500+</h3>
+          <p>Quality Articles</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stats-item" data-aos="fade-up" data-aos-delay="100">
+          <i class="bi bi-people"></i>
+          <h3>50K+</h3>
+          <p>Active Readers</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stats-item" data-aos="fade-up" data-aos-delay="200">
+          <i class="bi bi-award"></i>
+          <h3>15+</h3>
+          <p>Expert Authors</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="stats-item" data-aos="fade-up" data-aos-delay="300">
+          <i class="bi bi-globe"></i>
+          <h3>120+</h3>
+          <p>Countries Reached</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED POSTS ================= -->
+<section id="featured" class="section">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Featured Articles & Trending Topics</h2>
+      <p>Editor's top picks covering the latest trends in technology, design, SEO best practices, and digital marketing strategies for 2025.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6" data-aos="fade-up">
+        <article class="card h-100">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=500&fit=crop" class="card-img-top" alt="Artificial Intelligence neural networks and machine learning visualization">
+          <div class="card-body">
+            <span class="badge bg-primary mb-2">Technology</span>
+            <h5 class="card-title">The Future of Artificial Intelligence in Business & Healthcare</h5>
+            <p class="card-text">Explore how AI and machine learning are revolutionizing industries worldwide. Learn about neural networks, deep learning algorithms, natural language processing, and automation tools that are reshaping business operations and medical diagnostics.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted"><i class="bi bi-clock me-1"></i>12 min read</small>
+              <a href="blog-ai-future.html" class="btn btn-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <article class="card h-100">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=500&fit=crop" class="card-img-top" alt="Modern graphic design workspace with color palettes and typography samples">
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Design</span>
+            <h5 class="card-title">Graphic Design Trends 2025: Minimalism, Bold Typography & 3D Elements</h5>
+            <p class="card-text">Discover cutting-edge design trends including neo-brutalism, glassmorphism, and kinetic typography. Master modern layouts, color psychology, and UI/UX principles to create stunning visual experiences that engage audiences.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted"><i class="bi bi-clock me-1"></i>10 min read</small>
+              <a href="blog-design-trends.html" class="btn btn-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <article class="card h-100">
+          <img src="https://plus.unsplash.com/premium_photo-1685283298465-e52e933a3312?q=80&w=725&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="SEO optimization dashboard showing keyword rankings and analytics">
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">SEO</span>
+            <h5 class="card-title">Complete SEO Guide for Beginners: Rank #1 on Google</h5>
+            <p class="card-text">Master search engine optimization with our comprehensive guide. Learn on-page SEO techniques, keyword research strategies, backlink building, technical SEO, schema markup, and content optimization to boost your website's visibility.</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+              <small class="text-muted"><i class="bi bi-clock me-1"></i>15 min read</small>
+              <a href="blog-seo-guide.html" class="btn btn-primary btn-sm">Read More</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section id="categories" class="section bg-light">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Browse by Categories</h2>
+      <p>Explore specialized content across web development, digital marketing, freelancing, and creative design to advance your professional skills.</p>
+    </div>
+
+    <div class="row text-center gy-4">
+      <div class="col-lg-3 col-md-6" data-aos="fade-up">
+        <div class="card h-100">
+          <div class="card-body">
+            <i class="bi bi-cpu fs-1 text-primary mb-3"></i>
+            <h5>Technology & Web Development</h5>
+            <p class="text-muted">JavaScript, React, Python, Node.js, AI, Machine Learning, Cloud Computing, DevOps</p>
+            <a href="category-technology.html" class="btn btn-outline-primary">Explore 150+ Articles</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="card h-100">
+          <div class="card-body">
+            <i class="bi bi-palette fs-1 text-primary mb-3"></i>
+            <h5>Graphic Design & UI/UX</h5>
+            <p class="text-muted">Adobe Creative Suite, Figma, Canva, Color Theory, Typography, Brand Identity, User Experience</p>
+            <a href="category-design.html" class="btn btn-outline-primary">Explore 120+ Articles</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="card h-100">
+          <div class="card-body">
+            <i class="bi bi-graph-up fs-1 text-primary mb-3"></i>
+            <h5>Digital Marketing & SEO</h5>
+            <p class="text-muted">Content Marketing, Social Media Strategy, Email Marketing, Google Analytics, PPC Campaigns</p>
+            <a href="category-marketing.html" class="btn btn-outline-primary">Explore 180+ Articles</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="card h-100">
+          <div class="card-body">
+            <i class="bi bi-briefcase fs-1 text-primary mb-3"></i>
+            <h5>Freelancing & Business</h5>
+            <p class="text-muted">Client Management, Portfolio Building, Pricing Strategies, Passive Income, Remote Work</p>
+            <a href="category-freelancing.html" class="btn btn-outline-primary">Explore 90+ Articles</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LATEST ARTICLES ================= -->
+<section id="blog" class="section">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Latest Blog Posts & Tutorials</h2>
+      <p>Stay updated with fresh content on web development frameworks, SEO tactics, design tools, and marketing automation published weekly.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6" data-aos="fade-up">
+        <article class="card h-100">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=400&h=300&fit=crop" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Personal branding on social media platforms">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-info text-dark mb-2">Branding</span>
+                <h5>How to Build a Personal Brand Online: LinkedIn, Instagram & Portfolio Strategy</h5>
+                <p>Establish yourself as an industry expert with proven personal branding techniques. Learn content creation strategies, networking tactics, and portfolio optimization for freelancers and entrepreneurs.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">By Sarah Mitchell</small>
+                  <a href="blog-personal-brand.html" class="btn btn-link">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <article class="card h-100">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Website speed optimization dashboard and performance metrics">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-danger mb-2">Performance</span>
+                <h5>Website Speed Optimization: Core Web Vitals & Page Load Performance</h5>
+                <p>Improve Google rankings and user experience with advanced optimization techniques. Master image compression, lazy loading, CDN implementation, and caching strategies for lightning-fast websites.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">By Michael Chen</small>
+                  <a href="blog-speed-optimization.html" class="btn btn-link">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      
+      <div class="col-lg-6" data-aos="fade-up">
+        <article class="card h-100">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=300&fit=crop" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Social media marketing strategy dashboard with engagement metrics">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-primary mb-2">Marketing</span>
+                <h5>Mastering Social Media Marketing: Instagram, LinkedIn & TikTok Growth Strategies</h5>
+                <p>From content creation to analytics, learn platform-specific tactics for audience growth. Discover viral content strategies, influencer partnerships, and paid advertising optimization techniques.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">By Emily Rodriguez</small>
+                  <a href="blog-social-media.html" class="btn btn-link">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <article class="card h-100">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Web development code editor with HTML CSS JavaScript">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-success mb-2">Development</span>
+                <h5>Web Development Fundamentals: HTML5, CSS3, JavaScript & Responsive Design</h5>
+                <p>Build professional websites from scratch with our comprehensive tutorial. Master HTML semantics, CSS Grid, Flexbox, JavaScript ES6+, and mobile-first responsive design principles.</p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">By David Park</small>
+                  <a href="blog-web-dev-intro.html" class="btn btn-link">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-up">
+        <article class="card h-100">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=400&h=300&fit=crop" class="img-fluid h-100 w-100" style="object-fit: cover;" alt="Email marketing campaign design and automation workflow">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <span class="badge bg-warning text-dark mb-2">Email Marketing</span>
+                <h5>Email Marketing Automation: Mailchimp, ConvertKit & Campaign Strategies</h5>
+                <p>Build profitable email funnels with proven automation workflows. Learn list segmentation, A/B testing, copywriting techniques, and conversion optimization for maximum ROI.</p>
+                <div class="d-flex justify-content-between align-items-                <div class="d-flex justify-content-between align-items-center">
+                  <small class="text-muted">By Alex Johnson</small>
+                  <a href="blog-email-marketing.html" class="btn btn-link">Read Article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESOURCES / BACKLINKS ================= -->
+<section id="resources" class="section bg-light">
+  <div class="container">
+    <div class="section-title" data-aos="fade-up">
+      <h2>Recommended Learning Resources</h2>
+      <p>Trusted platforms and tools for learning SEO, development, design and digital marketing.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-md-4">
+        <ul>
+          <li><a href="https://developers.google.com/search" target="_blank">Google Search Central (SEO)</a></li>
+          <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs (HTML, CSS, JS)</a></li>
+          <li><a href="https://ahrefs.com/blog" target="_blank">Ahrefs SEO Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <ul>
+          <li><a href="https://www.canva.com/learn/" target="_blank">Canva Design School</a></li>
+          <li><a href="https://www.figma.com/resources/learn-design/" target="_blank">Figma Learn Design</a></li>
+          <li><a href="https://css-tricks.com" target="_blank">CSS-Tricks</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <ul>
+          <li><a href="https://neilpatel.com/blog/" target="_blank">Neil Patel Marketing Blog</a></li>
+          <li><a href="https://moz.com/blog" target="_blank">Moz SEO Resources</a></li>
+          <li><a href="https://www.hubspot.com/resources" target="_blank">HubSpot Marketing Guides</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section id="newsletter" class="section">
+  <div class="container">
+    <div class="newsletter text-center">
+      <h3>Subscribe for Weekly SEO & Tech Insights</h3>
+      <p>Join 50,000+ marketers, designers & developers learning every week.</p>
+
+      <form class="newsletter-form d-flex">
+        <input type="email" class="form-control" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT CTA ================= -->
+<section id="contact" class="section bg-light text-center">
+  <div class="container">
+    <h2>Have Questions or Want to Collaborate?</h2>
+    <p>Reach out for guest posts, partnerships, or advertising opportunities.</p>
+    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="row gy-4">
+
+      <div class="col-md-4">
+        <h4>Blogy</h4>
+        <p>Professional blog for technology, SEO, design & digital marketing learners.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      © 2025 Blogy. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Vendor JS -->
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+</body>
+</html>

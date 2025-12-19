@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Blogy - Professional Tech Blog, Design & Digital Marketing Insights 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Enhanced SEO Meta Tags -->
+  <meta name="description" content="Blogy offers expert articles on web development, AI technology, graphic design trends, SEO strategies, digital marketing tips, and freelancing guides. Learn from industry professionals and grow your skills with our comprehensive tutorials and resources.">
+  <meta name="keywords" content="tech blog 2025, web development tutorials, AI artificial intelligence, graphic design trends, SEO optimization guide, digital marketing strategies, freelancing tips, personal branding, content marketing, bootstrap templates, responsive web design, keyword research, backlink building, social media marketing, WordPress SEO, JavaScript tutorials, CSS frameworks, UI UX design, online business, passive income">
+  <meta name="author" content="Blogy Editorial Team">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <link rel="canonical" href="https://www.blogy.com">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Blogy - Professional Tech Blog, Design & Digital Marketing Insights">
+  <meta property="og:description" content="Master technology, design, and digital marketing with expert tutorials, SEO tips, and industry insights from professional creators.">
+  <meta property="og:image" content="https://www.blogy.com/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://www.blogy.com">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blogy">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@blogyofficial">
+  <meta name="twitter:title" content="Blogy - Tech, Design & Marketing Blog">
+  <meta name="twitter:description" content="Expert articles on web development, SEO, design, and digital marketing.">
+  <meta name="twitter:image" content="https://www.blogy.com/assets/img/og-image.jpg">
+
+  <!-- Structured Data - Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Blogy",
+    "url": "https://www.blogy.com",
+    "logo": "https://www.blogy.com/assets/img/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/blogy",
+      "https://www.twitter.com/blogyofficial",
+      "https://www.linkedin.com/company/blogy",
+      "https://www.instagram.com/blogy"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data - Website Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Blogy",
+    "url": "https://www.blogy.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.blogy.com/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <style>
+    :root {
+      --primary-color: #4A90E2;
+      --secondary-color: #2ECC71;
+      --dark-color: #2C3E50;
+      --light-bg: #F8F9FA;
+      --text-color: #333;
+      --border-radius: 12px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-color);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    /* Header Styles */
+    .header {
+      background: white;
+      padding: 20px 0;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin: 0;
+    }
+
+    .logo span {
+      color: var(--secondary-color);
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      font-size: 15px;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--primary-color);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 100px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+      opacity: 0.3;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+
+    /* Section Styles */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: var(--dark-color);
+      margin-bottom: 15px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: var(--primary-color);
+      border-radius: 2px;
+    }
+
+    .section-title p {
+      font-size: 18px;
+      color: #666;
+      max-width: 700px;
+      margin: 20px auto 0;
+    }
+
+    /* Card Styles */
+    .card {
+      border: none;
+      border-radius: var(--border-radius);
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .card-img-top {
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 25px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: var(--dark-color);
+    }
+
+    .card-text {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* Button Styles */
+    .btn-primary {
+      background: var(--primary-color);
+      border: none;
+      padding: 12px 30px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #3a7bc8;
+      transform: scale(1.05);
+    }
+
+    .btn-outline-primary {
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+
+    .btn-outline-primary:hover {
+      background: var(--primary-color);
+      color: white;
+    }
+
+    /* Stats Section */
+    .stats-item {
+      text-align: center;
+      padding: 30px;
+    }
+
+    .stats-item i {
+      font-size: 50px;
+      color: var(--primary-color);
+      margin-bottom: 15px;
+    }
+
+    .stats-item h3 {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--dark-color);
+      margin-bottom: 10px;
+    }
+
+    .stats-item p {
+      color: #666;
+      font-size: 16px;
+    }
+
+    /* Newsletter Section */
+    .newsletter {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 60px 0;
+      border-radius: var(--border-radius);
+    }
+
+    .newsletter h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .newsletter-form input {
+      border-radius: 25px 0 0 25px;
+      border: none;
+      padding: 15px 25px;
+      font-size: 16px;
+    }
+
+    .newsletter-form button {
+      border-radius: 0 25px 25px 0;
+      padding: 15px 35px;
+      background: var(--secondary-color);
+      border: none;
+      font-weight: 600;
+    }
+
+    /* Footer Styles */
+    .footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+
+    .footer h4 {
+      color: white;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    .footer a {
+      color: #ccc;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer a:hover {
+      color: var(--primary-color);
+    }
+
+    .social-links a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 10px;
+      transition: all 0.3s;
+    }
+
+    .social-links a:hover {
+      background: var(--primary-color);
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+      .section { padding: 50px 0; }
+      .section-title h2 { font-size: 28px; }
+    }
+
+    .bg-light {
+      background: var(--light-bg) !important;
+    }
+
+    .text-muted {
+      color: #666 !important;
+    }
+
+    .badge {
+      padding: 6px 12px;
+      border-radius: 15px;
+      font-weight: 500;
+      font-size: 12px;
+    }
+  </style>
+  <body>
+</head>
+
+  <header class="header">
+     <div class="container d-flex justify-content-between align-items-center"> <a href="index.html" class="logo text-decoration-none"><h1>Blogy<span>.</span></h1></a> <nav class="d-none d-md-block"> <ul class="d-flex gap-4 mb-0"> <li><a class="active" href="#home">Home</a></li> <li><a href="#categories">Categories</a></li> <li><a href="#blog">Articles</a></li> <li><a href="#resources">Resources</a></li> <li><a href="#contact">Contact</a></li> </ul> </nav> <form class="d-flex ms-3" role="search" aria-label="Search articles"> <input class="form-control me-2" type="search" placeholder="Search SEO, Design, Tech..." aria-label="Search blog articles"> <button class="btn btn-outline-primary" type="submit">Search</button> </form> </div>
+ </header>
+ <section class="hero">
+  <div class="container">
+    <h2>Mastering Social Media Marketing</h2>
+    <p>Boost engagement, brand awareness, and conversions across social platforms in 2025.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&h=630&fit=crop" alt="Social media marketing">
+      <div class="card-body">
+        <h3>Strategies for Success</h3>
+        <p>Create engaging content, schedule posts, use analytics to measure performance, leverage influencers, and run paid ad campaigns to maximize reach and ROI.</p>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h2>Related Posts</h2>
+    </div>
+    <div class="related-posts">
+      <a href="blog-personal-brand.html">Personal Branding Online</a>
+      <a href="blog-seo-guide.html">Complete SEO Guide</a>
+      <a href="blog-ai-future.html">Future of AI</a>
+      <a href="blog-design-trends.html">Graphic Design Trends</a>
+      <a href="blog-speed-optimization.html">Website Speed Optimization</a>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="row gy-4">
+
+      <div class="col-md-4">
+        <h4>Blogy</h4>
+        <p>Professional blog for technology, SEO, design & digital marketing learners.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      © 2025 Blogy. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Vendor JS -->
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+ </body>
+ </html>
